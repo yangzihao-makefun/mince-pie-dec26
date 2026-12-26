@@ -33,3 +33,4 @@ if __name__ == "__main__":
 
 # Second revision Dec 26: counted the line again; the
 # procedure joke and the delicious evidence both fit.
+# Third pass Dec 26: ran it, output unchanged.
